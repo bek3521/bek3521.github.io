@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kuan-Yu (Stephen) Chuang | Game & UI Programmer</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --accent-hover: #79c0ff;
+      --tag-bg: rgba(88, 166, 255, 0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: var(--accent-hover); text-decoration: underline; }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header / Hero */
+    header {
+      padding: 80px 0 60px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.85rem;
+      color: var(--accent);
+      background: var(--tag-bg);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+      font-weight: 500;
+    }
+
+    h1 {
+      font-size: 2.6rem;
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      color: var(--muted);
+      max-width: 680px;
+      margin-bottom: 28px;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .btn:hover {
+      border-color: var(--accent);
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0d1117;
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      color: #0d1117;
+    }
+
+    /* Sections */
+    section {
+      padding: 56px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 24px;
+    }
+
+    /* Projects */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 6px;
+    }
+
+    .card-role {
+      font-size: 0.85rem;
+      color: var(--accent);
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .tag {
+      font-size: 0.78rem;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--tag-bg);
+      color: var(--accent);
+    }
+
+    .card-links {
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .skill-box h3 {
+      font-size: 1rem;
+      margin-bottom: 10px;
+      color: var(--accent);
+    }
+
+    .skill-box p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    /* Footer */
+    footer {
+      padding: 40px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 2rem; }
+      header { padding: 56px 0 40px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <span class="badge">Game & UI Programmer</span>
+      <h1>Kuan-Yu (Stephen) Chuang</h1>
+      <p class="subtitle">
+        Game Programming student at Humber College specializing in Unreal Engine 5, C++, responsive UI/UX systems (UMG), and gameplay architecture.
+      </p>
+      <div class="cta-group">
+        <a class="btn btn-primary" href="#projects">View Projects</a>
+        <a class="btn" href="https://github.com/bek3521" target="_blank">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/kuan-yu-chuang" target="_blank">LinkedIn</a>
+        <a class="btn" href="mailto:stephenchuang0624@gmail.com">Email Me</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div class="project-grid">
+
+        <article class="card">
+          <div>
+            <h3>Bush Battles</h3>
+            <div class="card-role">Gameplay & UI Programmer</div>
+            <p>
+              A top-down 1v1 asymmetric hide-and-seek multiplayer game in Unreal Engine 5. Implemented bush stealth mechanics, single-shot spirit bullet penalties, scout radar, actor-component inventory, and UMG menus/HUD.
+            </p>
+            <div class="tags">
+              <span class="tag">Unreal Engine 5</span>
+              <span class="tag">Blueprints</span>
+              <span class="tag">UMG</span>
+              <span class="tag">Multiplayer</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/bek3521/Bush_Battles" target="_blank">View on GitHub →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>The Last Piece</h3>
+            <div class="card-role">UI & Gameplay Programmer (Active Development)</div>
+            <p>
+              A turn-based tactical chess game in Unreal Engine 5. Built game phase management (Deployment, Combat, Game Over), a 5x5 dynamic grid system, drag-and-drop placement with snap-back validation, right-click targeting, and a Behavior Tree AI opponent.
+            </p>
+            <div class="tags">
+              <span class="tag">Unreal Engine 5</span>
+              <span class="tag">UMG</span>
+              <span class="tag">Behavior Trees</span>
+              <span class="tag">Tactical Grid</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/bek3521/The_Last_Piece" target="_blank">View on GitHub →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>The Perfect Layout</h3>
+            <div class="card-role">C++ Engine & Systems Programmer</div>
+            <p>
+              A 2D puzzle game built on a custom C++ and Raylib engine inspired by Feng Shui and Five Elements mechanics. Features grid snapping, scrollable inventory UI, and Tiled map integration.
+            </p>
+            <div class="tags">
+              <span class="tag">C++</span>
+              <span class="tag">Raylib</span>
+              <span class="tag">Custom Engine</span>
+              <span class="tag">2D UI</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/bek3521" target="_blank">GitHub Profile →</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Languages</h3>
+          <p>C++, Unreal Blueprints, GLSL, HTML / CSS</p>
+        </div>
+        <div class="skill-box">
+          <h3>Engines & Graphics</h3>
+          <p>Unreal Engine 5 (UMG, MetaSounds, Behavior Trees, Replication), OpenGL, Raylib, SDL3</p>
+        </div>
+        <div class="skill-box">
+          <h3>Tools & Workflow</h3>
+          <p>Git, GitHub, Git LFS, Visual Studio, Autodesk 3ds Max, ImGui, Tiled</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p style="color: var(--muted); max-width: 720px;">
+        With a background in Life Sciences and Quality Assurance, I bring a detail-oriented, analytical mindset to game programming. I enjoy building clean, modular gameplay and UI systems from first principles—focusing on responsive player feedback, clear code architecture, and reliable team collaboration.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Kuan-Yu (Stephen) Chuang · Built with GitHub Pages</p>
+    </div>
+  </footer>
+
+</body>
+</html>
